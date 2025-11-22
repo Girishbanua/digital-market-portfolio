@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Girish Banua Digital Marketer Portfolio</title>
+    <style>
+      * {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        font-size: larger;
+        background: #f5f5f5;
+        color: #333;
+      }
+
+      header {
+        background: #0a0a0a74;
+        color: white;
+        padding: 80px 20px;
+        text-align: center;
+        position: relative;
+      }
+      .heroimg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        filter: blur(10px);
+      }
+      header h1 {
+        margin: 0;
+        font-size: 3rem;
+      }
+
+      header p {
+        margin-top: 10px;
+        font-size: 1.2rem;
+        opacity: 0.8;
+      }
+
+      nav {
+        background: #1111119d;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: 0.3s;
+      }
+
+      nav a:hover {
+        color: #00c4cc;
+      }
+
+      .section {
+        padding: 60px 20px;
+        max-width: 1100px;
+        margin: auto;
+      }
+      img,
+      video {
+        width: 100%;
+      }
+      #about {
+        background-color: rgba(255, 255, 255, 0.5);
+        padding: 20px;
+        border-radius: 20px;
+        margin-top: 30px;
+      }
+      @media screen and (min-width: 600px) {
+        #about {
+          display: flex;
+          align-items: start;
+          justify-content: space-between;
+          gap: 30px;
+        }
+      }
+      .skills-grid,
+      .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .poster-grid {
+        display: flex;
+        gap: 30px;
+        padding: 10px;
+        align-items: center;
+      }
+      #skills {
+        margin-top: 70px;
+      }
+      .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .card img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 30px;
+        background: #111;
+        color: white;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Girish Banua</h1>
+      <p>
+        Digital Marketer | Video Editor | Graphic Designer | Social Media
+        Manager
+      </p>
+      <img class="heroimg" src="./images/newpic2.webp" alt="" />
+    </header>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="section">
+      <div>
+        <h2>About Me</h2>
+        <p>
+          Creative digital marketer specializing in social media management,
+          video editing, and graphic design. I help brands build a strong online
+          presence through visually appealing content and effective marketing
+          strategy. My goal is to create content that not only looks great but
+          also connects with the audience and delivers measurable results.
+        </p>
+      </div>
+      <div>
+        <img src="./images/newpic2.webp" alt="profile img" />
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="card">
+          🎨 <b>Graphic Design </b><br /><br />Posters, Social Media Creatives,
+          Canva, Photoshop
+        </div>
+        <div class="card">
+          🎬 <b>Video Editing</b><br /><br />Reels, Shorts, Promos, CapCut,
+          Premiere Pro
+        </div>
+        <div class="card">
+          📱 <b>Social Media</b><br /><br />Content Strategy, Management,
+          Hashtags, Engagement
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <h2>Video Projects</h2>
+      <div class="portfolio-grid">
+        <div class="card">
+          <video src="./images/dubaiVideo2.mp4" controls></video>
+          <p>Tourism video promotion</p>
+        </div>
+        <div class="card">
+          <video src="./images/nonVegBreakfast.mp4" controls></video>
+          <p>Hotel dish promotion</p>
+        </div>
+        <div class="card">
+          <video src="./images/Comp 1.mp4" controls></video>
+          <p>Beauty Salon promotion</p>
+        </div>
+        <div class="card">
+          <video src="./images/1221.mp4" controls></video>
+          <p>village video promotion</p>
+        </div>
+      </div>
+      <h2>Poster Designs</h2>
+      <div class="poster-grid">
+        <div class="postercard">
+          <img src="./images/design tree 2.jpg" alt="" />
+        </div>
+        <div>
+          <div class="postercard">
+            <img src="./images/blood donation.png" alt="" />
+          </div>
+          <div class="postercard">
+            <img src="./images/Untitled-1.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Email: girishbanua837@gmail.com</p>
+      <p>
+        LinkedIn:
+        <a
+          href="https://www.linkedin.com/in/girishchandra-banua-1509b0256/"
+          target="_blank"
+          >Click here</a
+        >
+      </p>
+      <p>
+        Instagram:
+        <a href="https://www.instagram.com/girishbanua/" target="_blank"
+          >Click here</a
+        >
+      </p>
+    </section>
+
+    <footer>© 2025 Girish Banua | Digital Marketing Portfolio</footer>
+  </body>
+</html>
